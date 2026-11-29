@@ -665,6 +665,7 @@ unsorted
 - [ChatWise](https://www.iplaysoft.com/chatwise.html) - 小巧速度快！全功能 AI 助手客户端 (支持 DeepSeek / OpenAI 等模型 API)
 - [边界AICHAT](https://tg.ai1foo.com/) 集百家AI模型于一身 [小众软件](https://www.appinn.com/aichat4-0/)
 - [Paper2GUI](https://xiaobaituai.com/) 🚀🚀🌟: 让每个人都简单方便的使用前沿人工智能技术.一款面向普通人的 AI 桌面 APP 工具箱，免安装即开即用，已支持 40+AI 模型，内容涵盖 AI 绘画、语音合成、视频补帧、视频超分、目标检测、图片风格化、OCR 识别等领域。支持 Windows、Mac、Linux 系统。 [on Github](https://github.com/Baiyuetribe/paper2gui)
+- [Motion Transfer AI](https://motiontransfer.app/) - 用参考视频让照片动起来：上传角色照片和动作参考视频或模板，生成角色动起来的视频，注册赠送免费积分。
 
 - [exo](https://github.com/exo-explore/exo): Run your own AI cluster at home with everyday devices.
 
